@@ -154,7 +154,7 @@ It reads [`data/numbers.csv`](data/numbers.csv), which also says where we found 
 
 ## About this project
 
-This project was built with AI tools and checked with the tests in this repository. To run them, use `python3 -m unittest discover -s tests`. The project is independent and not connected to ZATCA.
+AI tools helped in the process. The tests in this repository check the result. To run them, use `python3 -m unittest discover -s tests`. The project is independent and not connected to ZATCA.
 
 [MIT licence](LICENSE). Copyright (c) 2026 Mohamed Abdelbaky.
 
