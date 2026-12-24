@@ -1,0 +1,3 @@
+number,source,what_we_found,seen_on
+300275171900003,https://cma.gov.sa/en/Market/Prospectuses/Documents/GGI_en.pdf,"A typing mistake in the document. Five pages later it gives the company's ten-digit tax number as 3002781719, and as far as we can tell a VAT number starts with that number. The Arabic version (GGI_ar.pdf) also prints 300278171900003, which starts with it and fits.",2026-12-24
+310572152900003,https://cma.gov.sa/Market/Prospectuses/Documents/wajd_life_ar.pdf,Not explained. The number appears once in the document and we found no second source for it. It could be a typing mistake or a real exception to the rule.,2026-12-24

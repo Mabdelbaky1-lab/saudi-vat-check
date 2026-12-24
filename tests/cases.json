@@ -1,0 +1,860 @@
+{
+ "about": "Answers worked out separately from the project's own code. text is what someone types. sql says whether the SQL version must give the same answer.",
+ "cases": [
+  {
+   "text": "300000699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "a real number",
+   "sql": true
+  },
+  {
+   "text": "301191771900003",
+   "number": "301191771900003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "a real number",
+   "sql": true
+  },
+  {
+   "text": "311123479500003",
+   "number": "311123479500003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "a real number",
+   "sql": true
+  },
+  {
+   "text": "300002471110003",
+   "number": "300002471110003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "a VAT group number",
+   "sql": true
+  },
+  {
+   "text": "\u0663\u0660\u0660\u0660\u0660\u0660\u0666\u0669\u0669\u0666\u0660\u0660\u0660\u0660\u0663",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "Arabic digits",
+   "sql": false
+  },
+  {
+   "text": "\u06f3\u06f0\u06f0\u06f0\u06f0\u06f0\u06f6\u06f9\u06f9\u06f6\u06f0\u06f0\u06f0\u06f0\u06f3",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "Persian digits",
+   "sql": false
+  },
+  {
+   "text": "\u0663\u0660\u0660\u0660\u0660\u0660\u066699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "Arabic and ordinary digits mixed",
+   "sql": false
+  },
+  {
+   "text": "300 000 699 600 003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "spaces and hyphens",
+   "sql": true
+  },
+  {
+   "text": "3000-0069-9600-003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "spaces and hyphens",
+   "sql": true
+  },
+  {
+   "text": "  300000699600003  ",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "spaces and hyphens",
+   "sql": true
+  },
+  {
+   "text": " 300-000 699-600 003 ",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "spaces and hyphens",
+   "sql": true
+  },
+  {
+   "text": "300000\u2013699600\u2014003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "other dashes and spaces",
+   "sql": false
+  },
+  {
+   "text": "300\u00a0000\u202f699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "other dashes and spaces",
+   "sql": false
+  },
+  {
+   "text": "\t300000699600003\r\n",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "other dashes and spaces",
+   "sql": false
+  },
+  {
+   "text": "300000\u2212699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "other dashes and spaces",
+   "sql": false
+  },
+  {
+   "text": "\u3000300000699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "other dashes and spaces",
+   "sql": false
+  },
+  {
+   "text": "\u200f300000699600003\u200f",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "invisible characters",
+   "sql": false
+  },
+  {
+   "text": "\ufeff300000699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "invisible characters",
+   "sql": false
+  },
+  {
+   "text": "\u202b300000699600003\u202c",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "invisible characters",
+   "sql": false
+  },
+  {
+   "text": "\u2066300000699600003\u2069",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "invisible characters",
+   "sql": false
+  },
+  {
+   "text": "3000006\u200b99600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "invisible characters",
+   "sql": false
+  },
+  {
+   "text": "300000\u00ad699600003",
+   "number": "300000699600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "invisible characters",
+   "sql": false
+  },
+  {
+   "text": "3.00001E+14",
+   "number": "3.00001E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "3,00001E+14",
+   "number": "3,00001E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "3\u066b00001E+14",
+   "number": "3\u066b00001E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "\u0663\u066b\u0660\u0660\u0660\u0660\u0661E+\u0661\u0664",
+   "number": "3\u066b00001E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "3E+14",
+   "number": "3E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 3,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "3.00001e14",
+   "number": "3.00001e14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": " 3.00001E+14 ",
+   "number": "3.00001E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "\u200e3.00001E+14",
+   "number": "3.00001E+14",
+   "answer": "look_again",
+   "reason": "shortened",
+   "digits": 8,
+   "why": "shortened by a spreadsheet",
+   "sql": false
+  },
+  {
+   "text": "SA300000699600003",
+   "number": "SA300000699600003",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 15,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "300000699600003.",
+   "number": "300000699600003.",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 15,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "300000699600003.0",
+   "number": "300000699600003.0",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 16,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "300,000,699,600,003",
+   "number": "300,000,699,600,003",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 15,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "300000699600003 / 1010203896",
+   "number": "300000699600003/1010203896",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 25,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "VAT",
+   "number": "VAT",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 0,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "<img src=x onerror=alert(1)>",
+   "number": "<imgsrc=xonerror=alert(1)>",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 1,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "=300000699600003",
+   "number": "=300000699600003",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 15,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "300000699600OO3",
+   "number": "300000699600OO3",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 13,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "\uff13\uff10\uff10\uff10\uff10\uff10\uff16\uff19\uff19\uff16\uff10\uff10\uff10\uff10\uff13",
+   "number": "\uff13\uff10\uff10\uff10\uff10\uff10\uff16\uff19\uff19\uff16\uff10\uff10\uff10\uff10\uff13",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 0,
+   "why": "something other than digits",
+   "sql": false
+  },
+  {
+   "text": "3.00001E-14",
+   "number": "3.00001E14",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 8,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "3.00001E+14 SAR",
+   "number": "3.00001E+14SAR",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 8,
+   "why": "something other than digits",
+   "sql": false
+  },
+  {
+   "text": "- 3 -x",
+   "number": "3x",
+   "answer": "look_again",
+   "reason": "not_digits",
+   "digits": 1,
+   "why": "something other than digits",
+   "sql": true
+  },
+  {
+   "text": "",
+   "number": "",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 0,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "   ",
+   "number": "",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 0,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "-",
+   "number": "",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 0,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "\u200f",
+   "number": "",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 0,
+   "why": "wrong length",
+   "sql": false
+  },
+  {
+   "text": "3",
+   "number": "3",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 1,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "30000069960000",
+   "number": "30000069960000",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 14,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "3000006996000033",
+   "number": "3000006996000033",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 16,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "300000699600003 300002471110003",
+   "number": "300000699600003300002471110003",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 30,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "3000006996",
+   "number": "3000006996",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 10,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "3333333333333333333333333333333333333333",
+   "number": "3333333333333333333333333333333333333333",
+   "answer": "look_again",
+   "reason": "length",
+   "digits": 40,
+   "why": "wrong length",
+   "sql": true
+  },
+  {
+   "text": "100000699600003",
+   "number": "100000699600003",
+   "answer": "look_again",
+   "reason": "start_end",
+   "digits": 15,
+   "why": "wrong first or last digit",
+   "sql": true
+  },
+  {
+   "text": "000000699600003",
+   "number": "000000699600003",
+   "answer": "look_again",
+   "reason": "start_end",
+   "digits": 15,
+   "why": "wrong first or last digit",
+   "sql": true
+  },
+  {
+   "text": "300000699600004",
+   "number": "300000699600004",
+   "answer": "look_again",
+   "reason": "start_end",
+   "digits": 15,
+   "why": "wrong first or last digit",
+   "sql": true
+  },
+  {
+   "text": "700000699600007",
+   "number": "700000699600007",
+   "answer": "look_again",
+   "reason": "start_end",
+   "digits": 15,
+   "why": "wrong first or last digit",
+   "sql": true
+  },
+  {
+   "text": "000000000000000",
+   "number": "000000000000000",
+   "answer": "look_again",
+   "reason": "start_end",
+   "digits": 15,
+   "why": "wrong first or last digit",
+   "sql": true
+  },
+  {
+   "text": "300000000000003",
+   "number": "300000000000003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "300012345600003",
+   "number": "300012345600003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "300123456700003",
+   "number": "300123456700003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "310000000000003",
+   "number": "310000000000003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "310098765400003",
+   "number": "310098765400003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "310122393500003",
+   "number": "310122393500003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "310123456700003",
+   "number": "310123456700003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "311111111100003",
+   "number": "311111111100003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "311111111101113",
+   "number": "311111111101113",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "311111111110013",
+   "number": "311111111110013",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "311111111111113",
+   "number": "311111111111113",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "312345678912343",
+   "number": "312345678912343",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "399999999800003",
+   "number": "399999999800003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "399999999900003",
+   "number": "399999999900003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number",
+   "sql": false
+  },
+  {
+   "text": "399999 9999 00003",
+   "number": "399999999900003",
+   "answer": "look_again",
+   "reason": "sample",
+   "digits": 15,
+   "why": "a sample number with spaces",
+   "sql": false
+  },
+  {
+   "text": "310000699600003",
+   "number": "310000699600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 2",
+   "sql": true
+  },
+  {
+   "text": "304000699600003",
+   "number": "304000699600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 3",
+   "sql": true
+  },
+  {
+   "text": "300100699600003",
+   "number": "300100699600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 4",
+   "sql": true
+  },
+  {
+   "text": "300040699600003",
+   "number": "300040699600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 5",
+   "sql": true
+  },
+  {
+   "text": "300001699600003",
+   "number": "300001699600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 6",
+   "sql": true
+  },
+  {
+   "text": "300000099600003",
+   "number": "300000099600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 7",
+   "sql": true
+  },
+  {
+   "text": "300000609600003",
+   "number": "300000609600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 8",
+   "sql": true
+  },
+  {
+   "text": "300000693600003",
+   "number": "300000693600003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 9",
+   "sql": true
+  },
+  {
+   "text": "300000699700003",
+   "number": "300000699700003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "one wrong digit, position 10",
+   "sql": true
+  },
+  {
+   "text": "311213479500003",
+   "number": "311213479500003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "digits 4 and 5 swapped",
+   "sql": true
+  },
+  {
+   "text": "311132479500003",
+   "number": "311132479500003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "digits 5 and 6 swapped",
+   "sql": true
+  },
+  {
+   "text": "311124379500003",
+   "number": "311124379500003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "digits 6 and 7 swapped",
+   "sql": true
+  },
+  {
+   "text": "311123749500003",
+   "number": "311123749500003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "digits 7 and 8 swapped",
+   "sql": true
+  },
+  {
+   "text": "311123497500003",
+   "number": "311123497500003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "digits 8 and 9 swapped",
+   "sql": true
+  },
+  {
+   "text": "311123475900003",
+   "number": "311123475900003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "digits 9 and 10 swapped",
+   "sql": true
+  },
+  {
+   "text": "319519204600003",
+   "number": "319519204600003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "not noticed: 3rd and 8th digits swapped",
+   "sql": true
+  },
+  {
+   "text": "310519694200003",
+   "number": "310519694200003",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "not noticed: 7th and 10th digits swapped",
+   "sql": true
+  },
+  {
+   "text": "300000699600013",
+   "number": "300000699600013",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "not noticed: digits 11 to 14 are not covered",
+   "sql": true
+  },
+  {
+   "text": "300000699699993",
+   "number": "300000699699993",
+   "answer": "fits",
+   "reason": "matches",
+   "digits": 15,
+   "why": "not noticed: digits 11 to 14 are not covered",
+   "sql": true
+  },
+  {
+   "text": "300000050000003",
+   "number": "300000050000003",
+   "answer": "cannot_tell",
+   "reason": "tenth_is_zero",
+   "digits": 15,
+   "why": "tenth digit 0, and the rule gives 0",
+   "sql": true
+  },
+  {
+   "text": "300000004000003",
+   "number": "300000004000003",
+   "answer": "cannot_tell",
+   "reason": "tenth_is_zero",
+   "digits": 15,
+   "why": "tenth digit 0, and the rule gives 10",
+   "sql": true
+  },
+  {
+   "text": "300000014000003",
+   "number": "300000014000003",
+   "answer": "look_again",
+   "reason": "check_digit",
+   "digits": 15,
+   "why": "tenth digit 0, and the rule gives something else",
+   "sql": true
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "answers": {
+    "fits": { "en": "Looks right", "ar": "يبدو صحيحًا" },
+    "look_again": { "en": "Look again", "ar": "يحتاج إلى مراجعة" },
+    "cannot_tell": { "en": "Can't tell", "ar": "لا يمكن الجزم" }
+  },
+  "reasons": {
+    "matches": {
+      "en": "The check digit matches.",
+      "ar": "رقم التحقق مطابق."
+    },
+    "shortened": {
+      "en": "A spreadsheet has shortened this number. Format the cell as a number with no decimals, then copy it again.",
+      "ar": "اختصر برنامج جداول البيانات هذا الرقم. نسّق الخلية كرقم بدون منازل عشرية، ثم انسخه من جديد."
+    },
+    "not_digits": {
+      "en": "It contains something other than digits.",
+      "ar": "يحتوي على حروف أو رموز غير الأرقام."
+    },
+    "length": {
+      "en": "Digits found: {n}. A VAT number has 15.",
+      "ar": "عدد الخانات: {n}. الرقم الضريبي من 15 خانة."
+    },
+    "start_end": {
+      "en": "A Saudi VAT number starts and ends with 3.",
+      "ar": "يبدأ الرقم الضريبي السعودي بالرقم 3 وينتهي به."
+    },
+    "sample": {
+      "en": "This is a sample number from technical documents.",
+      "ar": "هذا رقم تجريبي من مستندات فنية."
+    },
+    "check_digit": {
+      "en": "There seems to be a mistake in the first ten digits. Compare them with the invoice or the VAT certificate.",
+      "ar": "يبدو أن في الخانات العشر الأولى من اليسار خطأً. قارنها بالفاتورة أو بشهادة ضريبة القيمة المضافة."
+    },
+    "tenth_is_zero": {
+      "en": "We haven't seen a real number with 0 as its tenth digit. Check it on the tax authority's page.",
+      "ar": "لم نجد رقمًا حقيقيًا خانته العاشرة صفر. تحقق من هذا الرقم في موقع هيئة الزكاة والضريبة والجمارك."
+    }
+  },
+  "page": {
+    "title": { "en": "Saudi VAT number check", "ar": "فحص الرقم الضريبي السعودي" },
+    "intro": {
+      "en": "Catch typing mistakes in Saudi VAT numbers before they reach an invoice or a supplier list.",
+      "ar": "اكتشف أخطاء الكتابة في الأرقام الضريبية السعودية قبل أن تصل إلى فاتورة أو قائمة موردين."
+    },
+    "label": { "en": "VAT numbers, one per line", "ar": "الأرقام الضريبية، رقم في كل سطر" },
+    "check": { "en": "Check", "ar": "افحص" },
+    "clear": { "en": "Clear", "ar": "امسح الكل" },
+    "copy": { "en": "Copy results", "ar": "انسخ النتائج" },
+    "copied": {
+      "en": "Copied. If your spreadsheet shortens the numbers, format the column as a number with no decimals.",
+      "ar": "تم النسخ. إذا اختصر برنامج جداول البيانات الأرقام، فنسّق العمود كرقم بدون منازل عشرية."
+    },
+    "copy_failed": {
+      "en": "Your browser blocked copying. Select the results and copy them yourself.",
+      "ar": "منع المتصفح النسخ. حدد النتائج وانسخها بنفسك."
+    },
+    "empty": { "en": "Type or paste at least one number.", "ar": "اكتب رقمًا واحدًا على الأقل أو الصقه." },
+    "column_number": { "en": "Number", "ar": "الرقم" },
+    "column_answer": { "en": "Result", "ar": "النتيجة" },
+    "column_reason": { "en": "Reason", "ar": "السبب" },
+    "too_many": {
+      "en": "Showing 1,000 of {n}, starting with the ones to look at again. Copy the results to get them all.",
+      "ar": "تظهر هنا 1,000 نتيجة من أصل {n}، تبدأ بما يحتاج إلى مراجعة. انسخ النتائج للحصول عليها كلها."
+    },
+    "limits_title": { "en": "What this can't tell you", "ar": "ما لا تكشفه هذه الأداة" },
+    "limit_registered": {
+      "en": "Whether the number is registered or still active. Look it up on the tax authority's page for that.",
+      "ar": "ما إذا كان الرقم مسجلًا أو ما زال ساريًا. للتأكد من ذلك، ابحث عنه في موقع هيئة الزكاة والضريبة والجمارك."
+    },
+    "limit_last_digits": {
+      "en": "Whether digits 11 to 14 are right. The check digit doesn't cover them.",
+      "ar": "ما إذا كانت الخانات من 11 إلى 14 صحيحة، لأن رقم التحقق لا يشملها."
+    },
+    "limit_chance": {
+      "en": "Whether a number is made up. About 1 in 12 made-up numbers looks right by chance.",
+      "ar": "ما إذا كان الرقم مختلقًا، لأن نحو رقم واحد من كل 12 رقمًا مختلقًا يبدو صحيحًا بالصدفة."
+    },
+    "rule_title": { "en": "Where the rule comes from", "ar": "من أين جاءت طريقة الحساب؟" },
+    "rule": {
+      "en": "The tenth digit is a check digit, calculated from the nine before it. We found no official explanation of how, so we worked out this rule from numbers that companies have published. It fits {fit} of the {n} on our list. The full list is on GitHub, including the {rest} that don't fit.",
+      "ar": "الخانة العاشرة من اليسار هي رقم التحقق، وتُحسب من الخانات التسع التي قبلها. لم نجد شرحًا رسميًا لطريقة الحساب، فاستنتجناها من أرقام نشرتها الشركات. وهي تنطبق على {fit} من أصل {n} من الأرقام في قائمتنا. القائمة كاملة على GitHub، وفيها أيضًا الأرقام التي لا تنطبق عليها، وعددها {rest}."
+    },
+    "private": { "en": "The numbers you type are not sent anywhere.", "ar": "الأرقام التي تكتبها لا تُرسل إلى أي مكان." },
+    "independent": {
+      "en": "This is an independent project. It is not connected to ZATCA, the tax authority.",
+      "ar": "هذا مشروع مستقل، ولا يتبع هيئة الزكاة والضريبة والجمارك."
+    },
+    "official": {
+      "en": "Look a number up on the tax authority's page",
+      "ar": "ابحث عن رقم في موقع الهيئة"
+    },
+    "code": { "en": "Code and data on GitHub", "ar": "الشفرة المصدرية والبيانات على GitHub" },
+    "switch": { "en": "العربية", "ar": "English" }
+  }
+}
