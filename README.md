@@ -111,7 +111,7 @@ The rule only needs the first ten digits, so it notices the mistakes in the tax 
 ### The two numbers that do not fit
 
 - `300275171900003` is the first typing mistake above.
-- `310572152900003` is not explained. It appears once in one document, and we found no second source for it. It could be a typing mistake or a real exception to the rule.
+- `310572152900003` looks like a typing mistake too, but that isn't proven. It appears once in one document, we found no second source for it, and the tax authority's lookup had no data for it on 24 December 2026. The same search did find a number that we know is real.
 
 Both are in [`data/misfits.csv`](data/misfits.csv), with links to the documents.
 
@@ -143,7 +143,7 @@ You can repeat this with one command. It finds the rule again and runs the four 
 python3 find_rule.py
 ```
 
-It reads [`data/numbers.csv`](data/numbers.csv), which also says where we found each number. We collected them from public pages and documents on 24 December 2026, and looked none of them up on the tax authority's website. We left out 72 others that we saw on websites, mostly of small businesses and online shops, because some may belong to private individuals. All 72 fit the rule.
+It reads [`data/numbers.csv`](data/numbers.csv), which also says where we found each number. We collected them from public pages and documents on 24 December 2026, not from the tax authority's website. We left out 72 others that we saw on websites, mostly of small businesses and online shops, because some may belong to private individuals. All 72 fit the rule.
 
 ## Sources
 
@@ -193,7 +193,7 @@ This project was built with AI tools and checked with the tests in this reposito
 
 لم نبحث عن مثل هذه الأخطاء بصورة منهجية، ولذلك لا نعرف مدى انتشارها.
 
-ويبقى رقم واحد بلا تفسير، وهو `310572152900003`. ظهر مرة واحدة في مستند واحد، ولم نجد له مصدرًا ثانيًا. قد يكون خطأ كتابة، وقد يكون استثناءً حقيقيًا. تجد الرقمين اللذين لا تنطبق عليهما طريقة الحساب في [`data/misfits.csv`](data/misfits.csv).
+ويبقى رقم واحد، وهو `310572152900003`. يبدو أنه خطأ كتابة أيضًا، لكن ذلك غير مؤكد: ظهر مرة واحدة في مستند واحد، ولم نجد له مصدرًا ثانيًا، ولم تظهر أي بيانات عند البحث عنه في موقع هيئة الزكاة والضريبة والجمارك في 24 ديسمبر 2026، مع أن البحث نفسه أظهر بيانات رقم آخر نعرف أنه صحيح. تجد الرقمين اللذين لا تنطبق عليهما طريقة الحساب في [`data/misfits.csv`](data/misfits.csv).
 
 ### ما لا تكشفه هذه الأداة
 
